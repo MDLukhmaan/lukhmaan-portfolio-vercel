@@ -10,12 +10,7 @@ export async function getStoreFor(name) {
 // Upstash's REST API: one POST per command, so no client library is needed.
 function redisStore(name) {
 
-  console.log('REDIS ENV CHECK:', {
-  hasKvUrl: !!process.env.KV_REST_API_URL,
-  hasKvToken: !!process.env.KV_REST_API_TOKEN,
-  hasUpstashUrl: !!process.env.UPSTASH_REDIS_REST_URL,
-  hasUpstashToken: !!process.env.UPSTASH_REDIS_REST_TOKEN,
-});
+ 
   
   const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
   const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
