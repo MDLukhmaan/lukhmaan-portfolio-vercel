@@ -1,0 +1,16 @@
+{
+  "name": "lukhmaan-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "setup-email": "node tools/setup-email.mjs",
+    "hash-password": "node tools/hash-password.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "nodemailer": "^11.1.0"
+  }
+}
