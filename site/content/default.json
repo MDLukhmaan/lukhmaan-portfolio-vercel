@@ -1,0 +1,602 @@
+{
+  "site": {
+    "name": "Mohammed Lukhmaan Shariff",
+    "shortName": "Lukhmaan",
+    "role": "Full Stack Developer",
+    "location": "Karnataka, India",
+    "email": "lukhmaan321@gmail.com",
+    "phoneDisplay": "+91 91081 59768",
+    "phoneIntl": "919108159768",
+    "whatsappText": "Hi Lukhmaan! I came across your portfolio and would like to connect.",
+    "linkedin": "https://www.linkedin.com/in/lukhmaan-shariff-9b5b58368",
+    "instagram": "https://www.instagram.com/__forthright_x/",
+    "instagramHandle": "@__forthright_x",
+    "github": "https://github.com/MDLukhmaan",
+    "githubHandle": "MDLukhmaan",
+    "resume": "assets/Lukhmaan-Shariff-Resume.pdf",
+    "headerPhoto": "assets/face.jpg",
+    "footerNote": "Designed & built with care."
+  },
+  "home": {
+    "status": "Open to job opportunities · Karnataka, India",
+    "title": "Crafting the\n*web* that just\nworks.",
+    "lead": "I'm **Mohammed Lukhmaan Shariff**, a Full Stack Developer who turns ideas into fast, responsive and genuinely useful web products, from polished React interfaces to dependable Java & Spring Boot back-ends.",
+    "stats": [
+      {
+        "value": "3",
+        "suffix": "",
+        "label": "Internships"
+      },
+      {
+        "value": "3",
+        "suffix": "",
+        "label": "Personal projects"
+      },
+      {
+        "value": "10",
+        "suffix": "+",
+        "label": "Hackathons"
+      }
+    ],
+    "marquee": [
+      "React.js",
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "JavaScript",
+      "Tailwind CSS",
+      "PHP",
+      "Hibernate",
+      "REST APIs",
+      "Git"
+    ],
+    "intro": "An Information Science engineer who lives where *clean code* meets thoughtful design. On my own I built Saptham, a complete EdTech platform, end to end and launched QR Lab AI, a live QR code generator. As an intern, I helped agency teams deliver real client websites.",
+    "servicesEyebrow": "What I do",
+    "servicesTitle": "From interface *to* database.",
+    "servicesLead": "I work across the whole stack, so the product feels right on screen and holds up behind it.",
+    "services": [
+      {
+        "icon": "screen",
+        "title": "Front-end development",
+        "text": "Responsive, component-driven interfaces in React.js, JavaScript and Tailwind CSS that look sharp and feel fast on every screen.",
+        "tags": [
+          "React.js",
+          "Vite",
+          "Tailwind",
+          "HTML/CSS"
+        ],
+        "flow": []
+      },
+      {
+        "icon": "api",
+        "title": "APIs & integration",
+        "text": "Clean REST endpoints that connect the screen to the data, with auth, forms and email built in.",
+        "tags": [],
+        "flow": [
+          "UI",
+          "API",
+          "DB"
+        ]
+      },
+      {
+        "icon": "layout",
+        "title": "Responsive by default",
+        "text": "Mobile-first layouts, reusable components and fast loads, so every screen size gets the same polish.",
+        "tags": [],
+        "flow": []
+      },
+      {
+        "icon": "database",
+        "title": "Back-end & databases",
+        "text": "REST APIs and business logic with Java, Spring Boot, Hibernate, JDBC and PHP, backed by well-structured MySQL and PostgreSQL schemas.",
+        "tags": [
+          "Spring Boot",
+          "Hibernate",
+          "PostgreSQL",
+          "REST"
+        ],
+        "flow": []
+      }
+    ],
+    "featuredEyebrow": "Personal project",
+    "featuredTitle": "Live *and* in use.",
+    "featuredProject": "QR Lab AI",
+    "teamsEyebrow": "Internships",
+    "teamsTitle": "Learned *with* great teams.",
+    "teams": [
+      {
+        "dates": "NOV 2025 — FEB 2026",
+        "company": "Windflex Creative",
+        "url": "https://windflexcreative.com/",
+        "text": "Worked in the web team building responsive client websites in React.js and PHP.",
+        "credit": "Client sites: [Shri Atharva Home Interiors](https://shriatharvahomeinteriors.com/), Skanda Legal Associates, Smart Cabz"
+      },
+      {
+        "dates": "FEB 2026 — MAR 2026",
+        "company": "Onecorpus Techworks",
+        "url": "",
+        "text": "Built and tuned a travel business website with HTML, CSS, JavaScript and PHP.",
+        "credit": "Client site: Shree Maruti Travels"
+      },
+      {
+        "dates": "SEP 2025 — NOV 2025",
+        "company": "Barleria Consulting",
+        "url": "",
+        "text": "Built React.js web apps from reusable components, integrated REST APIs and worked in Git.",
+        "credit": "Team projects"
+      }
+    ],
+    "creditNote": "Client projects belong to their companies and clients. I'm credited as an intern developer on these teams.",
+    "ctaEyebrow": "Have a role or project in mind?",
+    "ctaTitle": "Let's build something *remarkable.*"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Curious mind,\n*practical* builder.",
+    "lead": "Information Science engineer, full-stack developer and lifelong tinkerer from Karnataka, India.",
+    "photo": "assets/avatar.jpg",
+    "caption": "Full Stack Developer · India",
+    "born": "Born 9 November 2004",
+    "bigText": "Hi, I'm Lukhmaan. I build web products that are _fast_, _reliable_ and a pleasure to use.",
+    "story": [
+      "I'm a graduate in Information Science and Engineering from BGS Institute of Technology. I grew up in Kaiga, a small township in Karnataka, and found early that I like taking things apart to see how they work. Today that habit shows up as code: breaking big problems into clean, reusable pieces.",
+      "My foundation is in **Java, SQL, JDBC and Object-Oriented Programming**, and I've paired it with modern front-end work in **React.js and JavaScript**. Across three full-stack internships I've built responsive web apps, integrated REST APIs, and delivered production websites for real clients on tight timelines.",
+      "Beyond client work, I designed **Saptham**, a complete EdTech learning platform with role-based dashboards, live classes and QR attendance, and helped build a ROS-powered robot that detects and puts out fires on its own. I enjoy hackathons, learning new tools, and shipping things people actually use.",
+      "I care about the details: clean structure, fast load times and interfaces that just make sense. Every project is a chance to learn something new and build it a little better than the last."
+    ],
+    "education": [
+      {
+        "dates": "JUN 2022 — AUG 2026",
+        "degree": "Bachelor of Engineering",
+        "field": "Information Science and Engineering",
+        "school": "BGS Institute of Technology, Karnataka",
+        "score": "8.40",
+        "scoreLabel": "CGPA"
+      },
+      {
+        "dates": "2022",
+        "degree": "12th Grade · Pre-University",
+        "field": "Science",
+        "school": "Atomic Energy Central School, Kaiga",
+        "score": "",
+        "scoreLabel": ""
+      },
+      {
+        "dates": "2020",
+        "degree": "10th Grade · SSLC",
+        "field": "",
+        "school": "Atomic Energy Central School, Kaiga",
+        "score": "",
+        "scoreLabel": ""
+      }
+    ],
+    "resumeTitle": "The full story, *on one page.*",
+    "resumeText": "Experience, projects, skills, certifications and achievements in a single PDF.",
+    "skillsEyebrow": "Toolbox",
+    "skillsTitle": "Skills *&* tools.",
+    "skillsLead": "The languages, frameworks and tools I reach for every day.",
+    "skills": [
+      {
+        "group": "Programming",
+        "items": [
+          "Java",
+          "Python",
+          "JavaScript",
+          "C",
+          "C++"
+        ]
+      },
+      {
+        "group": "Web & Java Tech",
+        "items": [
+          "React.js",
+          "HTML",
+          "CSS",
+          "Tailwind",
+          "Spring Boot",
+          "Hibernate",
+          "JDBC",
+          "PHP"
+        ]
+      },
+      {
+        "group": "Databases",
+        "items": [
+          "SQL",
+          "MySQL",
+          "PostgreSQL",
+          "Oracle SQL"
+        ]
+      },
+      {
+        "group": "Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "Postman",
+          "VS Code",
+          "XAMPP",
+          "Antigravity",
+          "Adobe Express",
+          "Claude Code"
+        ]
+      }
+    ],
+    "certs": [
+      {
+        "title": "Java Full Stack Development",
+        "org": "JSpiders"
+      },
+      {
+        "title": "R Programming Course",
+        "org": "IIT Bombay"
+      },
+      {
+        "title": "Python for Beginners",
+        "org": "Scaler"
+      }
+    ],
+    "languages": [
+      {
+        "code": "EN",
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "code": "HI",
+        "name": "Hindi",
+        "level": "Professional"
+      },
+      {
+        "code": "KN",
+        "name": "Kannada",
+        "level": "Conversational"
+      }
+    ],
+    "xamppAdded": true,
+    "schoolingAdded": true
+  },
+  "work": {
+    "eyebrow": "Selected work",
+    "title": "Things I've *built.*",
+    "lead": "A mix of full-stack platforms, handy web tools and client websites. Each one started with a real problem and ended with something that works.",
+    "projects": [
+      {
+        "name": "Saptham",
+        "kind": "EdTech · Learning Management Platform",
+        "live": false,
+        "own": true,
+        "link": "",
+        "credit": "",
+        "summary": "A complete EdTech platform for a whole campus, with role-based dashboards, live classes, QR attendance and a job portal.",
+        "tags": [
+          "React.js",
+          "Vite",
+          "Tailwind CSS",
+          "Spring Boot",
+          "PostgreSQL"
+        ],
+        "bullets": [
+          "A responsive full-stack platform that brings a whole campus (students, faculty and admins) into one place.",
+          "Role-based dashboards with modules for live classes, assignments and assessments, QR-based attendance, study notes and a built-in job portal.",
+          "Replaces scattered tools and paperwork with one streamlined flow for learning and academic administration."
+        ],
+        "media": {
+          "type": "screenshot",
+          "label": "Saptham EdTech",
+          "images": [
+            {
+              "src": "assets/saptham.webp",
+              "url": "",
+              "alt": "Saptham EdTech homepage with the student learning dashboard"
+            }
+          ]
+        }
+      },
+      {
+        "name": "QR Lab AI",
+        "kind": "Web App · Smart QR Code Generator",
+        "live": true,
+        "own": true,
+        "link": "https://qr-lab-ai.netlify.app/",
+        "credit": "",
+        "summary": "Create beautiful QR codes instantly, with custom shapes, colours, logos and background images, a real-time preview, one-click download and email delivery.",
+        "tags": [
+          "React.js",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "PHP Mail"
+        ],
+        "bullets": [
+          "A sleek, responsive generator that supports many QR code types with an instant, real-time preview.",
+          "Full customization of shapes, colours, logos and backgrounds, one-click download, and PHP Mail integration to send codes straight to an inbox.",
+          "Designed mobile-first, so it feels just as smooth on a phone as on a desktop."
+        ],
+        "media": {
+          "type": "screenshot",
+          "label": "qr-lab-ai.netlify.app",
+          "images": [
+            {
+              "src": "assets/qr-1-home.jpg",
+              "url": "qr-lab-ai.netlify.app",
+              "alt": "QR Lab AI home page"
+            },
+            {
+              "src": "assets/qr-2-customizer.jpg",
+              "url": "qr-lab-ai.netlify.app/customize",
+              "alt": "QR Lab AI live customizer"
+            },
+            {
+              "src": "assets/qr-3-generate.jpg",
+              "url": "qr-lab-ai.netlify.app/generate",
+              "alt": "QR Lab AI generator page"
+            },
+            {
+              "src": "assets/qr-4-result.jpg",
+              "url": "qr-lab-ai.netlify.app/generate",
+              "alt": "A generated QR code with download options"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Shri Atharva Home Interiors",
+        "kind": "Client Website · Construction & Interiors",
+        "live": true,
+        "own": false,
+        "link": "https://shriatharvahomeinteriors.com/",
+        "credit": "Built as an intern at [Windflex Creative](https://windflexcreative.com/). The project belongs to Windflex Creative and its client.",
+        "summary": "Business website for a Bengaluru construction and interior design firm, built with the Windflex Creative web team.",
+        "tags": [
+          "React.js",
+          "JavaScript",
+          "PHP",
+          "Responsive UI"
+        ],
+        "bullets": [
+          "Business website for a Bengaluru construction and interior design firm, which I worked on as part of the Windflex Creative web team.",
+          "Showcases architecture, construction and interior services, a project gallery and key stats, with clear calls to action throughout.",
+          "Free-consultation enquiry form, quick call / WhatsApp / location buttons and a downloadable brochure, all responsive on every screen."
+        ],
+        "media": {
+          "type": "screenshot",
+          "label": "shriatharvahomeinteriors.com",
+          "images": [
+            {
+              "src": "assets/sa-1-home.jpg",
+              "url": "shriatharvahomeinteriors.com",
+              "alt": "Shri Atharva home page with consultation form"
+            },
+            {
+              "src": "assets/sa-2-about.jpg",
+              "url": "shriatharvahomeinteriors.com/#about",
+              "alt": "Shri Atharva about section"
+            },
+            {
+              "src": "assets/sa-3-services.jpg",
+              "url": "shriatharvahomeinteriors.com/#services",
+              "alt": "Shri Atharva services cards"
+            },
+            {
+              "src": "assets/sa-4-projects.jpg",
+              "url": "shriatharvahomeinteriors.com/#projects",
+              "alt": "Shri Atharva stats and project gallery"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Online Library Management",
+        "kind": "Web App · Records & Transactions",
+        "live": false,
+        "own": true,
+        "link": "",
+        "credit": "",
+        "summary": "A web-based system that manages books, members and every issue and return transaction in one dashboard.",
+        "tags": [
+          "Java",
+          "JDBC",
+          "SQL",
+          "HTML/CSS"
+        ],
+        "bullets": [
+          "A web-based system that manages books, members and every issue and return transaction in one dashboard.",
+          "Fast book search, issue/return tracking and admin controls that take the manual work out of running a library.",
+          "Built on a clean relational schema that keeps records accurate and easy to query."
+        ],
+        "media": {
+          "type": "screenshot",
+          "label": "localhost:8080/library",
+          "images": [
+            {
+              "src": "assets/lib-1-dashboard.jpg",
+              "url": "localhost:8080/library/dashboard",
+              "alt": "Library dashboard with book, member and loan stats and recent transactions"
+            },
+            {
+              "src": "assets/lib-2-books.jpg",
+              "url": "localhost:8080/library/books",
+              "alt": "Book catalogue with search, categories, shelf and availability"
+            },
+            {
+              "src": "assets/lib-3-issue.jpg",
+              "url": "localhost:8080/library/issue",
+              "alt": "Issue a book form with member lookup, due date and loan rules"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Real clients,\n*real* deadlines.",
+    "lead": "Three back-to-back full-stack internships where I went from building components to owning entire client websites from start to launch.",
+    "jobs": [
+      {
+        "dates": "FEB 2026 — MAR 2026",
+        "company": "Onecorpus Techworks Pvt Ltd",
+        "url": "",
+        "role": "Full Stack Developer Intern",
+        "bullets": [
+          "Designed and built the **Shree Maruti Travels (SMT)** website from the ground up with HTML, CSS, JavaScript and PHP.",
+          "Tuned responsiveness and functionality across devices for a smooth, user-friendly experience on every screen."
+        ],
+        "tags": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "PHP"
+        ]
+      },
+      {
+        "dates": "NOV 2025 — FEB 2026",
+        "company": "Windflex Creative Pvt Ltd",
+        "url": "https://windflexcreative.com/",
+        "role": "Full Stack Developer Intern",
+        "bullets": [
+          "Built responsive client websites in React.js, JavaScript, HTML, CSS and PHP, shaped around each client's requirements.",
+          "Delivered three client projects: [Shri Atharva Home Interiors](https://shriatharvahomeinteriors.com/), **Skanda Legal Associates** and **Smart Cabz**, all built from reusable UI components."
+        ],
+        "tags": [
+          "React.js",
+          "JavaScript",
+          "PHP",
+          "Responsive UI"
+        ]
+      },
+      {
+        "dates": "SEP 2025 — NOV 2025",
+        "company": "Barleria Consulting Services Pvt Ltd",
+        "url": "",
+        "role": "Full Stack Developer Intern",
+        "bullets": [
+          "Built responsive web applications with React.js, JavaScript, HTML and CSS using reusable UI components.",
+          "Integrated REST APIs and worked with Git for version control in a collaborative team workflow."
+        ],
+        "tags": [
+          "React.js",
+          "REST APIs",
+          "Git"
+        ]
+      }
+    ],
+    "achEyebrow": "Achievements",
+    "achTitle": "Hackathons *&* wins.",
+    "achLead": "I like building under pressure. Here's where I've competed and placed.",
+    "achievements": [
+      {
+        "medal": "1st",
+        "title": "One-Day Hackathon Workshop",
+        "text": "Secured first place at the hackathon organized by Zestech, BGSIT, Mandya."
+      },
+      {
+        "medal": "3rd",
+        "title": "Hack for Hostel",
+        "text": "Third place in a one-day hackathon by the Dept. of CSE, BGSIT, Mandya."
+      },
+      {
+        "medal": "24h",
+        "title": "National-Level Hackathon",
+        "text": "Took part in a 24-hour national-level hackathon organized by BGSCET."
+      },
+      {
+        "medal": "Sec",
+        "title": "Cybersecurity & Ethical Hacking",
+        "text": "Participated in a national-level hackathon by the Dept. of CSE, MIT."
+      },
+      {
+        "medal": "D&I",
+        "title": "Design & Innovation Clinic 2025",
+        "text": "Participant at the Design and Innovation Clinic hosted by CMTI."
+      }
+    ],
+    "certEyebrow": "Certificates",
+    "certTitle": "Proof *of* the work.",
+    "certLead": "Internship letters and course certificates, each one verifiable with its issuer. Tap a certificate to view it.",
+    "certificates": [
+      {
+        "title": "Full Stack Developer Internship",
+        "issuer": "Windflex Creative Pvt. Ltd.",
+        "date": "Nov 2025 – Mar 2026",
+        "kind": "Internship",
+        "verifiable": true,
+        "logo": "assets/certs/logos/windflex.jpg",
+        "image": "assets/certs/windflex-internship.jpg",
+        "text": "Certified for successfully completing an internship as a Full Stack Developer Intern at Windflex Creative, working on live client website projects with the web team. The company commended my sense of responsibility, dedication, sound technical understanding, problem-solving and ability to collaborate within the team.",
+        "details": [
+          "Role: Full Stack Developer Intern",
+          "Period: 3 Nov 2025 – 3 Mar 2026",
+          "Issued: 5 Apr 2026",
+          "Reference no.: WFC/2026/TECH/INT/135",
+          "Signed by: Nithish Raju, Director & CEO"
+        ]
+      },
+      {
+        "title": "Technology & Innovation Internship",
+        "issuer": "Barleria Consulting Services Pvt. Ltd.",
+        "date": "Sep 2025 – Apr 2026",
+        "kind": "Internship",
+        "verifiable": true,
+        "logo": "assets/certs/logos/barleria.jpg",
+        "image": "assets/certs/barleria-internship.jpg",
+        "text": "Completed an internship in the Technology and Innovation Department at Barleria Consulting, taking an active part in team projects and contributing to the development of the **EdTech University Management** project. Recognised for strong technical skills, a proactive learning attitude and excellent problem-solving.",
+        "details": [
+          "Department: Technology & Innovation",
+          "Period: 1 Sep 2025 – 30 Apr 2026",
+          "Project: EdTech University Management",
+          "Reference no.: BCS/2026/TECH/INT/101",
+          "Signed by: Shruthi B.R., Co-Founder & Director"
+        ]
+      },
+      {
+        "title": "Python for Beginners: Mastering the Essentials",
+        "issuer": "Scaler Topics",
+        "date": "15 Sep 2026",
+        "kind": "Course",
+        "verifiable": true,
+        "logo": "assets/certs/logos/scaler.jpg",
+        "image": "assets/certs/scaler-python.jpg",
+        "text": "Awarded a Certificate of Excellence by Scaler for completing the \"Python Course for Beginners With Certification: Mastering the Essentials\", covering Python fundamentals from syntax and data types to control flow, functions and problem-solving through hands-on coding challenges.",
+        "details": [
+          "Course: Python Course for Beginners: Mastering the Essentials",
+          "Covered: 121 video tutorials · 16 modules · 10 challenges",
+          "Awarded: 15 Sep 2026",
+          "Signed by: Anshuman Singh, Co-founder, Scaler"
+        ]
+      },
+      {
+        "title": "R Programming Training",
+        "issuer": "Spoken Tutorial Project, IIT Bombay",
+        "date": "Oct 2024",
+        "kind": "Training",
+        "verifiable": true,
+        "logo": "assets/certs/logos/iitb-spoken-tutorial.jpg",
+        "image": "assets/certs/iitb-r-participant.jpg",
+        "imageLabel": "Certificate of Participation",
+        "slides": [
+          {
+            "src": "assets/certs/iitb-r-programming.jpg",
+            "label": "Test certificate · 80%"
+          }
+        ],
+        "text": "Took part in a two-week Student Training Programme on R, organised by the Faculty of Engineering, Management and Technology with course material from the Spoken Tutorial Project, IIT Bombay. I then passed the remotely conducted R test under an honour invigilation system, scoring **80%** for 2 credits.",
+        "details": [
+          "Training: Student Training Programme on R",
+          "Period: 7 Oct – 21 Oct 2024",
+          "Organised by: Faculty of Engineering, Management and Technology",
+          "Test score: 80% · Credits: 2",
+          "Certificate code: 493880C9XE",
+          "Signed by: Prof. Kannan M Moudgalya, IIT Bombay"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's make\nsomething *together.*",
+    "lead": "Have a role or project in mind? I'm open to full-time jobs, internships and freelance work. Need a website built, or just want to say hi? My inbox is always open and I usually reply within a day.",
+    "bigText": "Let's turn your *idea* into something people love to use."
+  }
+}
